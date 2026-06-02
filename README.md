@@ -197,6 +197,22 @@ UR5 机械臂 → MuJoCo 仿真执行抓取
 -<img width="1238" height="942" alt="image" src="https://github.com/user-attachments/assets/0fdfbb4d-dd32-4013-b49a-6ee5b135e10f" />
 
 
+如果仿真窗口无法显示（仅限 VNC）
+如果只看到终端输出但没有图形窗口，在 VNC 里手动指定显示编号再运行一次：
+
+bash
+export DISPLAY=:1
+python main_yoloWorld_sam.py
+
+
+
+如果还是没有窗口，可以尝试切换渲染后端：
+
+bash
+export MUJOCO_GL=glfw
+export DISPLAY=:1
+python main_yoloWorld_sam.py
+
 
 
 这套方案已在 **Ubuntu 24.04 (Noble) + VNC + Docker 容器** 环境中完整验证通过。如需部署到其他环境（如真实机械臂、ROS 集成），可按此步骤调整。
