@@ -194,6 +194,9 @@ UR5 机械臂 → MuJoCo 仿真执行抓取
 - ✅ MuJoCo 窗口显示机械臂运动并抓取物体
 - ✅ Open3D 警告可忽略，不影响功能
 
----
+-<img width="1238" height="942" alt="image" src="https://github.com/user-attachments/assets/0fdfbb4d-dd32-4013-b49a-6ee5b135e10f" />
+
+
+
 
 这套方案已在 **Ubuntu 24.04 (Noble) + VNC + Docker 容器** 环境中完整验证通过。如需部署到其他环境（如真实机械臂、ROS 集成），可按此步骤调整。
